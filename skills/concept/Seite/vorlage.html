@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title><!--TITEL--></title>
+<meta name="claude:search" content="Vergleichsseite für Konzeptbilder eines Spiels: je Motiv mehrere gemalte Entwürfe nebeneinander. Man wählt einen oder mehrere aus, vergrößert Bilder und schreibt Wünsche dazu. Warmes Studiograu mit schwarzer Leiste und senfgelber Auswahl. Auch: Concept-Art-Auswahl, Moodboard, Abstimmung.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dcd6d0,#1b1b1c);--panel:light-dark(#ebe7e2,#29292a);--ink:light-dark(#1d1e20,#efeae4);--soft:light-dark(#55524e,#b5afa8);--line:light-dark(#bdb5ad,#46443f);--bar:#1d1e20;--barink:#efeae4;--pick:#e3a51c;--red:light-dark(#8c2622,#e2837c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed",Saira,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(34px,5vw,52px)}h3{font-size:24px}
+p{margin:0;max-width:68ch}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{max-width:1320px;margin:auto;padding-inline:max(16px,4vw)}
+header{padding-block:32px 26px}header p{margin-top:10px;color:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:var(--bar);color:var(--barink)}
+nav .w{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:2px;padding-block:8px;overflow-x:auto}
+nav a{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;align-items:center;min-height:56px;padding:4px;color:inherit;text-decoration:none;border-radius:4px}
+nav a:hover{background:#333436}
+nav i{display:block;height:52px;border-radius:3px;background:#3a3b3d center/cover}
+nav b{display:block;font:700 19px/1.1 "Saira Condensed",sans-serif}
+nav span span{display:block;font-size:14px;line-height:1.25;color:#bdb7b0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav a.on span span{color:var(--pick)}
+section{padding-block:44px 34px;border-top:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.top p{color:var(--soft);margin-top:6px}
+.sw{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.sw input{width:22px;height:22px;accent-color:var(--pick)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+article{position:relative;display:flex;flex-direction:column;background:var(--panel);border-radius:6px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+article.on{box-shadow:0 0 0 5px var(--pick)}
+.im{position:relative;display:block;width:100%;padding:0;border:0;background:#cfc9c3;aspect-ratio:var(--f,3/2)}
+.im img{width:100%;height:100%;object-fit:cover;display:block}
+.im svg,.lb svg{position:absolute;inset:0;width:100%;height:100%;display:none;pointer-events:none}
+.rig svg{display:block}
+.t{display:grid;gap:7px;padding:14px 16px 6px;flex:1;align-content:start}
+.t small{font-size:14px;color:var(--soft)}.t p{font-size:15px;line-height:1.42}.t .bad{color:var(--red)}.t .tip{justify-self:start;background:var(--ink);color:var(--bg);border-radius:4px;padding:2px 9px;font-size:14px;font-weight:600}
+.b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px 16px 16px}
+.b button,.done button,.lb button{min-height:46px;border-radius:4px;border:1px solid var(--ink);background:none;padding:0 16px;font-weight:600}
+.b .p{background:var(--ink);color:var(--bg)}
+article.on .p,.lb .p.on{background:var(--pick);border-color:var(--pick);color:#1d1e20}
+.n{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end;margin-top:22px}
+.n label{display:grid;gap:6px;font-weight:600}
+textarea{width:100%;min-height:78px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:4px;resize:vertical;font-size:16px;font-weight:400}
+.n button{min-height:46px;border-radius:4px;border:1px solid var(--line);background:none;padding:0 16px}.n button.on{background:var(--red);color:var(--bg);border-color:var(--red)}
+.done{background:var(--bar);color:var(--barink);padding-block:44px 56px}
+.done ul{list-style:none;margin:22px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.done .bi{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}
+.done img,.done .no{width:100%;aspect-ratio:var(--f,3/2);object-fit:cover;border-radius:4px;background:#3a3b3d;display:grid;place-items:center;color:#bdb7b0}
+.done li p{font-size:15px;color:#cfc9c3;white-space:pre-wrap;overflow-wrap:anywhere}.done h3{margin:10px 0 2px}
+.done button{border-color:var(--pick);background:var(--pick);color:#1d1e20}
+#st{display:inline-block;margin-left:14px;color:#cfc9c3}
+dialog.lb{width:min(1500px,96vw);max-width:none;max-height:96vh;padding:0;border:0;border-radius:6px;background:var(--bar);color:var(--barink)}
+.lb::backdrop{background:#000b}.lb figure{margin:0;position:relative;aspect-ratio:var(--f,3/2);max-height:80vh;max-width:100%;margin-inline:auto}
+.lb img{width:100%;height:100%;object-fit:contain;display:block}
+.lb div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px}.lb b{flex:1 1 200px;font:700 22px/1.1 "Saira Condensed",sans-serif}
+.lb button{border-color:#77736d}
+@media(max-width:760px){nav .w{grid-auto-columns:minmax(96px,1fr);padding-inline:8px}nav a{grid-template-columns:minmax(0,1fr);gap:3px}nav i{height:38px}nav b{font-size:16px}nav span span{font-size:13px}.n{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="w"><h1 id="frage"></h1>
+<p>Wähle je Motiv alles aus, was dir gefällt, auch mehrere Entwürfe. Darunter ist Platz für Wünsche oder Mischungen, etwa „Form vom ersten, Farben vom dritten“. Du kannst jederzeit umentscheiden.</p></header>
+<nav aria-label="Motive"><div class="w" id="nav"></div></nav>
+<main id="main"></main>
+<div class="done"><div class="w"><h2>Deine Auswahl</h2><ul id="sum"></ul><button id="copy">Auswahl als Text kopieren</button><span id="st" role="status"></span></div></div>
+<dialog class="lb" id="lb" aria-label="Großansicht"><figure id="fig"><img id="big" alt=""><svg id="bigs"></svg></figure><div><b id="cap"></b><button id="prev">Zurück</button><button id="next">Weiter</button><button class="p" id="take">Auswählen</button><button id="close">Schließen</button></div></dialog>
+<script>{
+const D=/*DATEN*/,V=D.motive;
+const $=i=>document.getElementById(i),esc=t=>String(t).replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`);
+const wahl={},keine={},wunsch={},jobs={};let db=null,cur=[0,0];
+for(const v of V){wahl[v.id]=[];keine[v.id]=false;wunsch[v.id]='';v.f=(v.format||'3:2').replace(':','/')}
+const gewaehlt=v=>v.entwuerfe.filter(o=>wahl[v.id].includes(o.id));
+const kasten=v=>`0 0 ${(v.punkteMass||[1536,1024]).join(' ')}`;
+const dots=v=>(v.punkte||[]).map(([x,y])=>`<circle cx="${+x}" cy="${+y}" r="11" fill="none" stroke="#fff" stroke-width="8"/><circle cx="${+x}" cy="${+y}" r="11" fill="none" stroke="#d0103a" stroke-width="5"/>`).join('');
+const mehrere=V.some(v=>v.entwuerfe.some(o=>o.runde>1));
+$('frage').textContent=D.frage;
+$('nav').innerHTML=V.map(v=>`<a href="#${v.id}" id="n-${v.id}"><i></i><span><b>${esc(v.titel)}</b><span></span></span></a>`).join('');
+$('main').innerHTML=V.map((v,a)=>`<section id="${v.id}" style="--f:${v.f}"><div class="w"><div class="top"><div><h2>${esc(v.titel)}</h2><p>${esc(v.text||'')}</p></div>${v.punkte?`<label class="sw"><input type="checkbox" id="r-${v.id}">Feste Punkte einblenden</label>`:''}</div><div class="g" id="g-${v.id}">${v.entwuerfe.map((o,b)=>`<article id="${o.id}"><button class="im" data-z="${a},${b}" aria-label="${esc(o.name)} vergrößern"><img src="img/${o.id}-s.jpg" alt="${esc(v.titel)}: ${esc(o.name)}" loading="${a+b<3?'eager':'lazy'}"><svg viewBox="${kasten(v)}">${dots(v)}</svg></button><div class="t">${v.empfehlung===o.id?'<span class="tip">Empfehlung</span>':''}<h3>${esc(o.name)}</h3><small>${esc(o.modell)}${mehrere?`, Runde ${o.runde}`:''}</small><p>${esc(o.idee)}</p><p class="bad">${esc(o.schwaeche)}</p></div><div class="b"><button class="p" data-p="${a},${b}" aria-pressed="false">Auswählen</button><button data-z="${a},${b}">Groß</button></div></article>`).join('')}</div><div class="n"><label for="t-${v.id}">Wünsche zu: ${esc(v.titel)}<textarea id="t-${v.id}" placeholder="Was soll anders werden? Was möchtest du mischen?"></textarea></label><button data-x="${v.id}" aria-pressed="false">Keiner davon</button></div></div></section>`).join('');
+function show(){
+  for(const v of V){const g=gewaehlt(v),x=keine[v.id],n=$('n-'+v.id);
+    n.className=g.length||x?'on':'';n.querySelector('i').style.backgroundImage=g[0]?`url(img/${g[0].id}-s.jpg)`:'';
+    n.querySelector('span span').textContent=g.length>1?`${g.length} gewählt`:g[0]?g[0].name:x?'Keiner davon':'offen';
+    for(const o of v.entwuerfe){const e=$(o.id),on=g.includes(o);e.classList.toggle('on',on);const b=e.querySelector('.p');b.textContent=on?'Ausgewählt':'Auswählen';b.setAttribute('aria-pressed',on)}
+    const b=document.querySelector(`[data-x="${v.id}"]`);b.classList.toggle('on',x);b.setAttribute('aria-pressed',x)}
+  $('sum').replaceChildren(...V.map(v=>{const g=gewaehlt(v),li=document.createElement('li');li.style.setProperty('--f',v.f);
+    li.innerHTML=(g.length?`<div class="bi">${g.map(o=>`<img src="img/${o.id}-s.jpg" alt="">`).join('')}</div>`:`<div class="no">${keine[v.id]?'Keiner davon':'Noch offen'}</div>`)+'<h3></h3><p></p>';
+    li.querySelector('h3').textContent=v.titel+(g.length?': '+g.map(o=>o.name).join(', '):'');li.querySelector('p').textContent=wunsch[v.id];return li}));
+  if($('lb').open)zoom(...cur)}
+const say=t=>$('st').textContent=t;
+function save(id){if(!db){say('Wird hier nicht gespeichert. Bitte als Text kopieren.');return}
+  say('Speichert …');const data={wahl:[...wahl[id]],keine:keine[id],wunsch:wunsch[id],zeit:new Date().toString()};
+  jobs[id]=(jobs[id]||Promise.resolve()).then(()=>db.doc('auswahl/'+id).set(data)).then(()=>say('Gespeichert. Claude kann deine Auswahl lesen.')).catch(()=>say('Speichern fehlgeschlagen. Bitte als Text kopieren.'))}
+function choose(v,o){const w=wahl[v.id],i=w.indexOf(o.id);if(i<0)w.push(o.id);else w.splice(i,1);keine[v.id]=false;show();save(v.id)}
+function none(id){keine[id]=!keine[id];if(keine[id])wahl[id]=[];show();save(id)}
+function zoom(a,b){cur=[a,b];const v=V[a],o=v.entwuerfe[b],on=wahl[v.id].includes(o.id);$('big').src=`img/${o.id}.jpg`;$('big').alt=o.name;$('fig').style.setProperty('--f',v.f);$('bigs').setAttribute('viewBox',kasten(v));$('bigs').innerHTML=dots(v);$('fig').classList.toggle('rig',!!$('r-'+v.id)?.checked);$('cap').textContent=`${v.titel}: ${o.name} (${b+1} von ${v.entwuerfe.length})`;$('take').classList.toggle('on',on);$('take').textContent=on?'Ausgewählt':'Auswählen';if(!$('lb').open)$('lb').showModal()}
+const step=d=>{const n=V[cur[0]].entwuerfe.length;zoom(cur[0],(cur[1]+d+n)%n)};
+document.addEventListener('click',e=>{const z=e.target.closest('[data-z]'),p=e.target.closest('[data-p]'),x=e.target.closest('[data-x]');
+  if(z)zoom(...z.dataset.z.split(',').map(Number));if(p){const[a,b]=p.dataset.p.split(',');choose(V[a],V[a].entwuerfe[b])}if(x)none(x.dataset.x)});
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('close').onclick=()=>$('lb').close();$('take').onclick=()=>choose(V[cur[0]],V[cur[0]].entwuerfe[cur[1]]);
+$('lb').addEventListener('click',e=>{if(e.target===$('lb'))$('lb').close()});
+addEventListener('keydown',e=>{if($('lb').open&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}});
+for(const v of V){if($('r-'+v.id))$('r-'+v.id).onchange=e=>$('g-'+v.id).classList.toggle('rig',e.target.checked);let h;$('t-'+v.id).oninput=e=>{wunsch[v.id]=e.target.value;clearTimeout(h);h=setTimeout(()=>{show();save(v.id)},700)}}
+$('copy').onclick=()=>{const t=V.map(v=>{const g=gewaehlt(v);return`${v.titel}: ${g.length?g.map(o=>`${o.name} (${o.modell}, ${o.id})`).join(' + '):keine[v.id]?'keiner davon':'offen'}${wunsch[v.id]?'\n  Wunsch: '+wunsch[v.id]:''}`}).join('\n');navigator.clipboard.writeText(t).then(()=>say('Kopiert.'),()=>say('Kopieren ging nicht.'))};
+show();
+(async()=>{db=self.claude?.use?await claude.use('db'):null;if(!db)return;
+  for(const v of V)db.doc('auswahl/'+v.id).onSnapshot(s=>{if(!s.exists)return;const d=s.data(),t=$('t-'+v.id);wahl[v.id]=Array.isArray(d.wahl)?d.wahl.map(String):[];keine[v.id]=d.keine===true;if(document.activeElement!==t){wunsch[v.id]=String(d.wunsch||'');t.value=wunsch[v.id]}show()},()=>{})})();
+}</script></body></html>

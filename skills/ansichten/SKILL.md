@@ -5,7 +5,7 @@ description: Sechs Ansichten eines Themas festlegen, mit freigegebenen Konzepten
 
 # Ansichten verbessern
 
-Lies zuerst den Abschnitt zu diesem Skill in der `AGENTS.md` des Repos und die Dokumente, auf die er verweist. Dort stehen Vorlagen, Aufnahmewerkzeug, Ablageort, Prüfungen und Abweichungen; sie gehen dieser Anleitung vor. Fehlt der Abschnitt, leite die Angaben aus dem Repo ab und nenne deine Annahmen.
+Lies zuerst die Projektwerte in `.agents/skills/ansichten/references.yaml` im Projekt, sonst in `.claude/skills/ansichten/references.yaml`. Dort stehen Vorlagen, Aufnahmewerkzeug, Ablageort, Prüfungen, Council und Abweichungen; diese Werte gehen dieser Anleitung vor. Die Regeln in der `AGENTS.md` des Repos gelten zusätzlich. Fehlt die Datei, leite die Werte aus dem Repo ab, nenne deine Annahmen und biete an, sie nach [references.example.yaml](references.example.yaml) anzulegen. In den lokalen Ordner gehört keine `SKILL.md`.
 
 Argument ist das Thema, etwa Spielfigur, Bahnhof oder Geländemotorrad. Optional legt der Nutzer Anzahl der Ansichten, Zielnote oder Mitglieder des Council fest. Fehlt das Thema auch im Gespräch, frage einmal danach.
 
@@ -59,4 +59,4 @@ Nenne am Anfang das Ziel in einer Zeile. Ohne andere Angabe: sechs Situationen, 
 
 - Je Situation in einem Satz die Änderung erklären. Galerie, Noten jeder Runde, offene Vorschläge und Einschränkungen nennen. Bei einem offenen PR die vier Zeilen der Council-Tabelle dort ergänzen.
 - Automatische Tests, eigenes Spielen und Nutzerurteil auseinanderhalten. Sage, was du nicht hören oder von Hand spielen konntest.
-- Dauerhafte projektspezifische Erkenntnisse gehören in die Dokumentation des Repos, nicht in diesen Skill. Mit letzter Prüfung und Ergebnis abschließen.
+- Dauerhafte projektspezifische Erkenntnisse gehören in die `references.yaml` oder die Dokumentation des Projekts, nicht in diesen Skill. Mit letzter Prüfung und Ergebnis abschließen.

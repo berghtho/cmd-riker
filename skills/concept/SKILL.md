@@ -5,7 +5,7 @@ description: Concept-Art zu einem Thema von drei Künstlern parallel entwerfen l
 
 # Konzepte entwerfen
 
-Lies zuerst den Abschnitt zu diesem Skill in der `AGENTS.md` des Repos und die Dokumente, auf die er verweist. Dort stehen Arbeitsordner, übliche Vorlagen, Ablage der Auswahl und Abweichungen; sie gehen dieser Anleitung vor. Fehlt der Abschnitt, leite die Angaben aus dem Repo ab und nenne deine Annahmen.
+Lies zuerst die Projektwerte in `.agents/skills/concept/references.yaml` im Projekt, sonst in `.claude/skills/concept/references.yaml`. Dort stehen Arbeitsordner, übliche Vorlagen, Künstler, Ablage der Auswahl und Abweichungen; diese Werte gehen dieser Anleitung vor. Die Regeln in der `AGENTS.md` des Repos gelten zusätzlich. Fehlt die Datei, leite die Werte aus dem Repo ab, nenne deine Annahmen und biete an, sie nach [references.example.yaml](references.example.yaml) anzulegen. In den lokalen Ordner gehört keine `SKILL.md`.
 
 Argument ist das Thema, etwa „vier Fahrzeuge“ oder „Werkbank“. Optional nennt der Nutzer Anzahl der Entwürfe, Künstler, Format, Vorlagen oder ein Budget. Fehlt das Thema auch im Gespräch, frage einmal danach.
 
@@ -21,9 +21,9 @@ Nenne am Anfang das Ziel in einer Zeile. Ohne andere Angabe: je Motiv zwei Entw�
 
 ## 2. Ordner und gemeinsamer Auftrag
 
-Arbeitsordner ist `<Thema>-<JJJJ-MM-TT>` in dem Ordner, den das Repo für Konzepte oder Belege vorsieht. Ohne Angabe nimm `Konzepte/<Thema>-<JJJJ-MM-TT>` im aktuellen Projektordner und nenne den Pfad. Darin:
+Arbeitsordner ist `workspace` aus der `references.yaml`. Ohne Angabe nimm `Konzepte/<Thema>-<JJJJ-MM-TT>` im aktuellen Projektordner und nenne den Pfad. Darin:
 
-- `auftrag.md`: der Text, den alle drei Künstler gleich bekommen. Er enthält Motive, feste Punkte, Geschichte, Gestaltungssprache, bisherige Wünsche, Kamera, Format und absolute Pfade der Vorlagen. Dazu gehören die üblichen Vorlagen des Repos und bereits gewählte Entwürfe, die dazu passen müssen.
+- `auftrag.md`: der Text, den alle drei Künstler gleich bekommen. Er enthält Motive, feste Punkte, Geschichte, Gestaltungssprache, bisherige Wünsche, Kamera, Format und absolute Pfade der Vorlagen. Dazu gehören die Vorlagen aus der `references.yaml` und bereits gewählte Entwürfe, die dazu passen müssen.
 - `seite.json`: Titel, Einleitung und Motive der Vergleichsseite, siehe [Seite/README.md](Seite/README.md).
 - `Runde-1/Neon`, `Runde-1/Higgsfield`, `Runde-1/Codex`: je ein Ordner pro Künstler. Weitere Runden bekommen eigene Ordner.
 
@@ -76,7 +76,7 @@ Nur für Higgsfield:
 - Mehrere gewählte Entwürfe bedeuten: engere Wahl oder Mischung. Der Wunschtext entscheidet. Ist er leer, frage nach.
 - Eine weitere Runde bekommt die gewählten Bilder als Vorlage und die Wünsche als Text. Soll ein Entwurf erhalten bleiben und nur eine Änderung oder weitere Ansicht bekommen, nimm das Werkzeug, aus dem er stammt. Ein Wechsel hat bei einem früheren Entwurf die Qualität sichtbar gesenkt.
 - Die neue Runde kommt auf dieselbe Seite. Kennungen alter Entwürfe bleiben gleich, damit die Auswahl erhalten bleibt.
-- Ist die Wahl getroffen, lege die gewählten Bilder als JPG dort ab, wo das Repo Entwürfe aufbewahrt, und beschreibe sie daneben: Vorgabe des Nutzers, Vorschläge des Agenten, Herkunft, bekannte Abweichungen, Datum und ob der Nutzer die Wahl ausdrücklich als endgültig bezeichnet hat.
+- Ist die Wahl getroffen, lege die gewählten Bilder als JPG unter `selected` aus der `references.yaml` ab und beschreibe sie daneben: Vorgabe des Nutzers, Vorschläge des Agenten, Herkunft, bekannte Abweichungen, Datum und ob der Nutzer die Wahl ausdrücklich als endgültig bezeichnet hat.
 - Für ein 3D-Modell braucht Tripo Ansichten von vorne, links, hinten und rechts. Biete sie an, erzeuge sie erst auf Wunsch.
 
 ## 7. Abschluss

@@ -1,0 +1,11 @@
+# Vorlage für <Projekt>/.agents/skills/concept/references.yaml (oder .claude/skills/concept/).
+# Nur ausfüllen, was vom Skill abweicht oder dort fehlt. Pfade relativ zum Projektordner oder absolut.
+workspace: Konzepte/<Thema>-<JJJJ-MM-TT>
+references:            # Übliche Vorlagen und Pflichtlektüre für den Auftrag
+  - path: docs/art-direction.md
+    use: Farben, Materialien, Stimmung
+artists: []            # leer: Standard des Skills
+selected:              # Ablage gewählter Entwürfe
+  folder: docs/<Thema>/Selected
+  describe: Vorgabe, Vorschläge, Herkunft, Abweichungen, Datum
+rules: []              # Umfang, Verbote, Abnahme

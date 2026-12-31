@@ -1,0 +1,19 @@
+# Vorlage für <Projekt>/.agents/skills/ansichten/references.yaml (oder .claude/skills/ansichten/).
+# Nur ausfüllen, was vom Skill abweicht oder dort fehlt. Pfade relativ zum Projektordner oder absolut.
+references:            # Vorlagen und Pflichtlektüre
+  - path: docs/art-direction.md
+    use: Farben, Materialien, Silhouetten
+capture:               # Aufnahme
+  tool: tools/capture.ps1
+  output: evidence/<thema>/
+  views: Drei feste Spielkameras je Situation
+  lighting: Tag und Abend
+  rules: []
+build: []              # Bau- und Leistungsregeln, die beim Verbessern gelten
+checks: []             # Prüfungen nach einer Änderung
+gallery: evidence/<thema>/index.html
+panel:                 # Council
+  members: []          # leer: Standard des Skills
+  target: 8
+  rules: []
+rules: []              # Umfang, Ausnahmen, Abnahme
